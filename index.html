@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Amani-Myriam Maamar — Analytics, AI, Optimization and Data Portfolio." name="description"/>
+<title>Amani-Myriam Maamar | Home</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root{
+      --ink:#101827;
+      --panel:#0b1426;
+      --panel-2:#101c32;
+      --line:#dce8ef;
+      --line-soft:#7398aa;
+      --cyan:#8f55eb;
+      --yellow:#eca438;
+      --purple:#de54a0;
+      --green:#5aaad5;
+      --pink:#ff6f98;
+      --white:#ffffff;
+      --text:#f4f7fb;
+      --muted:#cad5df;
+      --shadow:7px 7px 0 rgba(2,8,20,.45);
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+
+    body{
+      margin:0;
+      color:var(--ink);
+      font-family:"VT323", monospace;
+      font-size:22px;
+      line-height:1.45;
+      background: #302b50;
+      isolation: isolate;
+      min-height:100vh;
+    }
+
+    .page{
+      width:min(1460px, calc(100% - 34px));
+      margin:0 auto;
+      padding:58px 0 36px;
+    }
+
+    .hero{
+      text-align:center;
+      min-height:400px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:24px 20px 36px;
+    }
+    
+
+    h1,h2,h3,.pixel{
+      font-family:"Press Start 2P", monospace;
+    }
+
+    h1{
+      margin:0;
+      max-width:1200px;
+      font-size:clamp(2.1rem, 4.5vw, 4.1rem);
+      line-height:1.18;
+      letter-spacing:-.045em;
+      color:var(--ink);
+      text-shadow:4px 4px 0 rgba(255,255,255,.5);
+    }
+
+    .hero-desc{
+      max-width:860px;
+      margin:28px auto 0;
+      font-size:1.35rem;
+      font-weight:700;
+      color: #fcfcfc;
+      text-shadow:
+        2px 2px 0 #101827,
+        -1px -1px 0 #101827,
+        1px -1px 0 #101827,
+        -1px 1px 0 #101827;
+    }
+    .hero-desc strong{
+      color: #ffe4a4;
+    }
+
+    .sparkles{
+      margin-top:18px;
+      color:#d89100;
+      font-family:"Press Start 2P", monospace;
+      font-size:1.5rem;      /* bigger */
+      letter-spacing:.45em;
+      text-align:center;     /* centered */
+      width:100%;            /* centers across available space */
+    }
+
+    .ai-disclosure{
+      margin-top:18px;
+      color:#d89100;
+      font-family:"Press Start 2P", monospace;
+      text-align:center;     /* centered */
+      width:100%;            /* centers across available space */
+    }
+
+    .top-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:14px;
+      margin-top:14px;
+    }
+
+    .pixel-panel{
+      position:relative;
+      background:#0b1426c7;
+      color:var(--text);
+      border:3px solid var(--line);
+      box-shadow:var(--shadow);
+      padding:22px 22px 24px;
+      min-width:0;
+    }
+
+    .pixel-panel::before,
+    .pixel-panel::after{
+      content:"";
+      position:absolute;
+      width:12px;
+      height:12px;
+      background:var(--panel);
+    }
+
+    .pixel-panel::before{left:-4px; top:-4px}
+    .pixel-panel::after{right:-4px; bottom:-4px}
+
+    .section-title{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin:0 0 18px;
+      padding-bottom:16px;
+      border-bottom:3px dotted var(--line-soft);
+      color:var(--yellow);
+      font-size:1rem;
+      line-height:1.4;
+    }
+
+    .section-title .icon{
+      width:30px;
+      height:30px;
+      flex:0 0 30px;
+      display:grid;
+      place-items:center;
+      font-size:1.35rem;
+    }
+
+    .about p{
+      margin:0 0 18px;
+    }
+
+    .about p:last-child{margin-bottom:0}
+
+    .skill-group + .skill-group{margin-top:18px}
+
+    .skill-group h3{
+      margin:0 0 10px;
+      color:var(--cyan);
+      font-family:"VT323", monospace;
+      font-size:1.25rem;
+      letter-spacing:.04em;
+    }
+
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+
+    .chip{
+      border:2px solid var(--line);
+      padding:5px 10px;
+      background:#101a2e;
+      color:var(--text);
+      box-shadow:3px 3px 0 rgba(0,0,0,.25);
+      white-space:nowrap;
+    }
+
+    .interest-list{
+      display:grid;
+      gap:16px;
+      margin-top:6px;
+    }
+
+    .interest{
+      display:grid;
+      grid-template-columns:46px 1fr;
+      gap:12px;
+      align-items:center;
+    }
+
+    .interest-icon{
+      font-size:1.65rem;
+      text-align:center;
+      filter:saturate(1.1);
+    }
+
+    .projects{
+      margin-top:16px;
+    }
+
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .project-card{
+      border:2px solid #58768c;
+      padding:18px;
+      background:#101c32;
+      display:flex;
+      flex-direction:column;
+      min-height:300px;
+      box-shadow:4px 4px 0 rgba(0,0,0,.22);
+    }
+
+    .project-head{
+      display:grid;
+      grid-template-columns:62px 1fr;
+      gap:14px;
+      align-items:center;
+      margin-bottom:12px;
+    }
+
+    .project-icon{
+      width:62px;
+      height:62px;
+      display:grid;
+      place-items:center;
+      border:2px solid currentColor;
+      background:rgba(255,255,255,.04);
+      font-size:2rem;
+    }
+
+    .project-card:nth-child(1) .project-icon{color:var(--cyan)}
+    .project-card:nth-child(2) .project-icon{color:var(--purple)}
+    .project-card:nth-child(3) .project-icon{color:var(--green)}
+
+    .project-card h3{
+      margin:0;
+      font-family:"VT323", monospace;
+      font-size:1.45rem;
+      line-height:1.05;
+    }
+
+    .project-card p{
+      margin:8px 0 18px;
+      color:var(--muted);
+      flex:1;
+    }
+
+    .project-link,
+    .all-projects-link,
+    .icon-button{
+      text-decoration:none;
+      background:var(--white);
+      color:#101827;
+      border:2px solid #d6dce2;
+      box-shadow:4px 4px 0 rgba(0,0,0,.42);
+      transition:transform .12s steps(2), box-shadow .12s steps(2);
+    }
+
+    .project-link{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      justify-content:center;
+      min-height:46px;
+      padding:8px 12px;
+    }
+
+    .project-link:hover,
+    .all-projects-link:hover,
+    .icon-button:hover{
+      transform:translate(-2px,-2px);
+      box-shadow:6px 6px 0 rgba(0,0,0,.42);
+    }
+
+    .all-projects{
+      text-align:center;
+      margin-top:20px;
+    }
+
+    .all-projects-link{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      justify-content:center;
+      padding:10px 18px;
+    }
+
+    .contact{
+      margin-top:16px;
+    }
+
+    .contact-row{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:34px;
+      flex-wrap:wrap;
+      padding:4px 0 2px;
+    }
+
+    .contact-block{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:8px;
+      min-width:120px;
+    }
+
+    .icon-button{
+      width:66px;
+      height:66px;
+      display:grid;
+      place-items:center;
+      padding:0;
+    }
+
+    .icon-button svg,
+    .project-link svg,
+    .all-projects-link svg{
+      width:28px;
+      height:28px;
+      fill:currentColor;
+    }
+
+    .email-text{
+      color:var(--text);
+      word-break:break-word;
+      text-align:center;
+      font-size:1.15rem;
+    }
+
+    .contact-divider{
+      width:3px;
+      height:76px;
+      background:repeating-linear-gradient(
+        to bottom,
+        var(--line-soft) 0 7px,
+        transparent 7px 13px
+      );
+    }
+
+    @media (max-width: 1050px){
+      .top-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .interests{
+        grid-column:1 / -1;
+      }
+
+      .project-grid{
+        grid-template-columns:1fr;
+      }
+
+      .project-card{
+        min-height:auto;
+      }
+    }
+
+    /* phone turned upright */
+    @media (max-width: 720px){
+
+
+      .page{
+        position: relative;
+        z-index: 1;
+        width:100%;
+        margin: 0;
+        padding-top:28px;
+      }
+
+      .hero{
+        min-height:330px;
+        padding:10px 8px 26px;
+      }
+
+      h1{
+        font-size:clamp(2rem, 12vw, 3.1rem);
+        line-height:1.22;
+        text-shadow:3px 3px 0 rgba(255,255,255,.48);
+      }
+
+      .hero-desc{
+        margin-top:22px;
+        font-size:1.08rem;
+      }
+
+      .top-grid{
+        grid-template-columns:1fr;
+        gap:12px;
+      }
+
+      .interests{
+        grid-column:auto;
+      }
+
+      .pixel-panel{
+        padding:18px 16px 20px;
+        box-shadow:5px 5px 0 rgba(2,8,20,.42);
+      }
+
+      .project-grid{
+        gap:12px;
+      }
+
+      .project-head{
+        grid-template-columns:54px 1fr;
+      }
+
+      .project-icon{
+        width:54px;
+        height:54px;
+      }
+
+      .contact-row{
+        gap:20px;
+      }
+
+      .contact-divider{
+        display:none;
+      }
+
+      .email-text{
+        font-size:1rem;
+        max-width:270px;
+      }
+    }
+
+    /* phone turned sideways */
+    @media (max-width: 950px) and (orientation: landscape){
+
+
+
+      .page{
+        position:relative;
+        z-index:1;
+        width:100%;
+        margin: 0;
+      }
+    }
+
+    @media (max-width: 420px){
+      body{
+        font-size:19px;
+      }
+
+      .page{
+        width:100%;
+      }
+
+      h1{
+        font-size:clamp(1.65rem, 12vw, 2.4rem);
+      }
+
+      .section-title{
+        font-size:.82rem;
+      }
+
+      .chip{
+        font-size:.95rem;
+      }
+
+      .contact-row{
+        flex-direction:column;
+      }
+    }
+
+  
+    
+/* Two-page portfolio layout */
+.pixel-panel::before,.pixel-panel::after{display:none;content:none}
+.page{position:relative;z-index:1;width:min(1080px,calc(100% - 48px));margin:0 auto;padding:26px 0 36px}
+.hero{min-height:0;padding:16px 0 24px}
+h1{font-size:clamp(1.2rem,3.8vw,3rem);line-height:1.35;overflow-wrap:anywhere}
+.hero-desc{font-size:1.2rem;margin-top:16px;max-width:800px}
+.sparkles{font-size:.85rem;margin-top:12px;letter-spacing:.35em}
+.portfolio-section{margin:0;padding:24px;background:#0b1426e0;min-width:0}
+.home-grid,.work-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;align-items:start}
+.home-grid .contact,.work-grid .projects,.work-grid .experience{grid-column:1/-1}
+.home-grid .contact{padding:18px 22px}
+.contact-row{flex-direction:row;gap:20px}
+.contact-block{min-width:0}
+.icon-button{width:52px;height:52px}
+.interest-list{gap:10px}
+.page-link-row{display:flex;justify-content:center;margin:0 0 24px}
+.page-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 22px;border:2px solid var(--line);background:#101827;color:#ffe4a4;text-decoration:none;box-shadow:4px 4px 0 #10182766;font-size:1.2rem;text-align:center}
+.page-link:hover{background:#45305e}
+a:focus-visible{outline:3px solid #ffe4a4;outline-offset:3px}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project-card{min-height:0;min-width:0}
+.project-card h3,.chip{overflow-wrap:anywhere}
+.chip{white-space:normal}
+.cert-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.cert-list li{border-bottom:1px solid #58768c;padding-bottom:10px}
+.cert-list li:last-child{border:0;padding-bottom:0}
+.cert-status{display:block;color:#cad5df;font-size:.9em}
+.work-title{color:#fffefd;text-shadow:2px 2px 0 #101827;font-size:clamp(1.3rem,4vw,2.6rem)}
+.work-hero .hero-desc{margin-top:10px}
+@media(max-width:800px){.home-grid,.work-grid{grid-template-columns:minmax(0,1fr);gap:16px}.project-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.page{width:calc(100% - 28px);margin:0 auto;padding-top:20px}.hero{padding:10px 0 20px}h1{font-size:clamp(1.05rem,5vw,1.8rem)}.hero-desc{font-size:1.05rem}.portfolio-section{padding:18px 16px}.project-card{padding:14px}.page-link-row{margin-bottom:18px}.section-title{overflow-wrap:anywhere;line-height:1.65}.contact-row{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-link,.icon-button{transition:none}}
+
+/* Minimal shared page navigation */
+.site-nav{display:flex;justify-content:flex-end;align-items:center;gap:24px;margin:0 0 12px;padding:0 2px;flex-wrap:wrap}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;color:#fffefd;text-decoration:none;font-size:1.15rem;text-shadow:1px 2px 0 #101827;border-bottom:2px solid transparent}
+.site-nav a[aria-current="page"],.site-nav a:hover{color:#ffe4a4;border-bottom-color:transparent;background:transparent}
+@media(max-width:720px){.site-nav{justify-content:center;gap:24px;margin-bottom:10px}.site-nav a{font-size:1.1rem}}
+
+.site-nav{justify-content:center;gap:24px}
+[hidden]{display:none!important}
+
+/* Wider, balanced portfolio layout */
+@media (min-width: 1201px) {
+  .page { width: min(1360px, calc(100% - 64px)); }
+  .home-grid, .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+}
+@media (max-width: 1200px) {
+  .home-grid, .work-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .home-grid > .portfolio-section, .work-grid > .portfolio-section { height: auto; min-height: 0; }
+}
+
+/* One fixed, unfiltered background at every viewport size. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("bg1.png") center center / cover no-repeat;
+}
+
+/* Keep intermediate screens spacious and prevent legacy grid placement rules. */
+.page { width: min(1360px, calc(100% - 64px)); }
+.home-grid > .about, .home-grid > .interests, .work-grid > .skills { grid-column: auto; }
+@media (max-width: 1200px) {
+  .home-grid, .work-grid, .project-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .home-grid > *, .work-grid > * { grid-column: 1 / -1; height: auto; min-height: 0; }
+}
+@media (max-width: 720px) { .page { width: calc(100% - 28px); } }
+
+/* Project cards and consistent external links */
+.project-tech{color:#ffe4a4;font-size:1rem;margin:0 0 16px;overflow-wrap:anywhere}
+.project-card:nth-child(4) .project-icon{color:var(--yellow)}
+
+@media (min-width:1201px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+@media (max-width:1200px){.project-grid{grid-template-columns:minmax(0,1fr)}.project-card{min-height:0}}
+</style></head>
+<body><main class="page"><nav aria-label="Main navigation" class="site-nav"><a aria-current="page" href="#home">Home</a><a href="#portfolio">Portfolio</a></nav><div id="home"><section aria-labelledby="name" class="hero">
+<h1 class="work-title" id="name" style="color:#fffefd;">AMANI-MYRIAM<br/>MAAMAR</h1>
+<p class="hero-desc">
+<strong>Analytics · AI · Optimization</strong><br/><br/>
+        Master of Management in Analytics student at McGill University with a background in mathematics, statistics, and computer science.<br/>
+        Passionate about using data, analytical methods, and optimization to solve real-world business and operational challenges.
+      </p>
+<div class="sparkles">˖⊹˖⊹˖⊹˖</div>
+</section><div class="home-grid"><article class="pixel-panel about portfolio-section" id="about">
+<h2 class="section-title">ABOUT ME</h2>
+<p>My academic background has shaped the way I approach problems, combining analytical thinking, technical knowledge, and creativity. I’m naturally curious and enjoy understanding how things work, exploring different perspectives, and finding more efficient ways to approach challenges.</p>
+<p>I’m particularly interested in applying analytics and optimization to business operations, supply chains, and strategic decision-making, bridging the gap between technical solutions and practical business needs.</p>
+</article><article class="pixel-panel interests portfolio-section" id="interests">
+<h2 class="section-title">CAREER INTERESTS</h2>
+<div class="interest-list"><div>⊹ Supply Chain &amp; Logistics</div><div>⊹ Procurement &amp; Inventory Management</div><div>⊹ Optimization &amp; Operations Research</div><div>⊹ Business Analytics &amp; AI</div><div>⊹ Strategy &amp; Consulting</div><div>⊹ Process Improvement</div></div>
+</article><section class="pixel-panel contact portfolio-section" id="contact">
+<h2 class="section-title">CONNECT WITH ME</h2>
+<div class="contact-row"><div class="contact-block"><a aria-label="GitHub" class="icon-button" href="https://github.com/amani-1110" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.2c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.71-1.29-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.16 1.19a10.9 10.9 0 0 1 5.75 0c2.18-1.5 3.15-1.19 3.15-1.19.63 1.6.23 2.79.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.21c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7z"></path></svg></a></div>
+<div class="contact-block">
+<a aria-label="LinkedIn" class="icon-button" href="https://www.linkedin.com/in/axm1110" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7 0h3.83v2.19h.05C11.91 9.18 13.22 7.5 16.16 7.5 21.27 7.5 22 10.87 22 15.25V24h-4v-7.75c0-1.85-.03-4.23-2.58-4.23-2.58 0-2.97 2.01-2.97 4.1V24h-4V8z"></path>
+</svg>
+</a>
+</div>
+<div class="contact-block">
+<a aria-label="Email Amani-Myriam Maamar" class="icon-button" href="mailto:amanimyriam.maamar@gmail.com">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.51L12 13 22 6.51V6H2zm20 12V8.86l-9.45 6.14a1 1 0 0 1-1.1 0L2 8.86V18h20z"></path>
+</svg>
+</a>
+</div>
+</div>
+</section></div></div><div hidden="" id="portfolio"><header class="hero work-hero"><h1 class="work-title" style="color:#fffefd">PORTFOLIO</h1><p class="hero-desc"><strong>Amani-Myriam Maamar</strong></p></header><div class="work-grid"><article class="pixel-panel skills portfolio-section" id="skills">
+<h2 class="section-title">SKILLS</h2>
+<div class="skill-group">
+<h3>Programming &amp; Query Languages</h3>
+<div class="chips">
+<span class="chip">Python</span>
+<span class="chip">R</span>
+<span class="chip">SQL</span>
+<span class="chip">Java</span>
+<span class="chip">C++</span>
+<span class="chip">HTML/CSS/JS</span>
+</div>
+</div>
+<div class="skill-group">
+<h3>Data Processing &amp; Visualization</h3>
+<div class="chips">
+<span class="chip">Pandas</span>
+<span class="chip">NumPy</span>
+<span class="chip">Matplotlib</span>
+<span class="chip">Seaborn</span>
+<span class="chip">Spark</span>
+<span class="chip">Excel</span>
+</div>
+</div>
+<div class="skill-group">
+<h3>Machine Learning &amp; AI</h3>
+<div class="chips">
+<span class="chip">Scikit-learn</span>
+<span class="chip">TensorFlow</span>
+<span class="chip">Keras</span>
+<span class="chip">PyTorch</span>
+<span class="chip">XGBoost</span>
+<span class="chip">NLP</span>
+<span class="chip">Deep Learning</span>
+</div>
+</div>
+<div class="skill-group">
+<h3>Statistics &amp; Analytics</h3>
+<div class="chips">
+<span class="chip">Statistical Modelling</span>
+<span class="chip">Predictive Modelling</span>
+<span class="chip">Regression</span>
+<span class="chip">Time Series Analysis</span>
+<span class="chip">Forecasting</span>
+<span class="chip">Exploratory Data Analysis</span>
+<span class="chip">Hypothesis Testing</span>
+</div>
+</div>
+<div class="skill-group">
+<h3>Optimization &amp; Operations Research</h3>
+<div class="chips">
+<span class="chip">Mathematical Optimization</span>
+<span class="chip">Linear Programming</span>
+<span class="chip">Simulation</span>
+<span class="chip">Monte Carlo Methods</span>
+</div>
+</div>
+<div class="skill-group">
+<h3>Databases, MLOps &amp; Development</h3>
+<div class="chips">
+<span class="chip">MySQL</span>
+<span class="chip">Jupyter</span>
+<span class="chip">Docker</span>
+<span class="chip">GitHub</span>
+<span class="chip">MLflow</span>
+<span class="chip">Prefect</span>
+<span class="chip">VS Code</span>
+</div>
+</div>
+</article><section class="pixel-panel portfolio-section" id="certificates"><h2 class="section-title">CERTIFICATES</h2><ul class="cert-list"><li>Microsoft Office Specialist: Excel Associate (MO-210)<span class="cert-status">In progress</span></li><li>CSCMP Supply Chain Foundations: The Essentials<span class="cert-status">In progress</span></li><li>Rutgers Supply Chain Logistics<span class="cert-status">In progress</span></li><li>ASCM Supply Chain Procurement Certificate<span class="cert-status">In progress</span></li></ul></section><section class="pixel-panel projects portfolio-section" id="projects">
+<h2 class="section-title">PROJECTS</h2>
+<div class="project-grid"><article class="project-card"><div class="project-head"><div aria-hidden="true" class="project-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2c-1 0-2 1-2 3v5L3 15v2l7-2v4l-3 2v1l5-1 5 1v-1l-3-2v-4l7 2v-2l-7-5V5c0-2-1-3-2-3z"/></svg></div><h3>Air Freight Cargo Predictive Analytics</h3></div><p>Forecasts cargo delivery durations using shipment schedules and route data, supporting logistics planning and investigation of potential operational bottlenecks.</p><div class="project-tech">Python · Scikit-learn · Regression</div><a aria-label="View Air Freight Cargo Predictive Analytics (opens in a new tab)" class="project-link" href="https://github.com/amani-1110/air-freight-cargo-predictive-analytics" rel="noopener noreferrer" target="_blank">View Project <span aria-hidden="true">↗</span></a></article><article class="project-card"><div class="project-head"><div aria-hidden="true" class="project-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 3v3M10 3h4M5 8h14v12H5zM2 11v6M22 11v6M9 16h6"/><path d="M8 11h2v2H8zM14 11h2v2h-2z" fill="currentColor" stroke="none"/></svg></div><h3>Predictive Robot Repositioning</h3></div><p>Combines deep learning and simulation to evaluate idle robot positioning strategies that aim to reduce unnecessary warehouse travel without increasing order waiting times.</p><div class="project-tech">Python · Deep Learning · Simulation</div><a aria-label="View Predictive Robot Repositioning (opens in a new tab)" class="project-link" href="https://github.com/amani-1110/PRP" rel="noopener noreferrer" target="_blank">View Project <span aria-hidden="true">↗</span></a></article><article class="project-card"><div class="project-head"><div aria-hidden="true" class="project-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M3.5 10.5l4.1-1.1-1.1-4.1M20.5 13.5l-4.1 1.1 1.1 4.1M3.5 13.5l4.1 1.1-1.1 4.1M20.5 10.5l-4.1-1.1 1.1-4.1"/></svg></div><h3>Montreal Snow Removal Analytics</h3></div><p>Uses historical operational and weather data to identify boroughs at risk of longer-than-usual snow removal operations, supporting resource planning using a Gamma generalized linear model (GLM).</p><div class="project-tech">Gamma GLM · Machine Learning</div><a aria-label="View Montreal Snow Removal Analytics (opens in a new tab)" class="project-link" href="https://drive.google.com/drive/folders/1IoIZutfixSDfVutMt2q9FCfS-vAee_pZ" rel="noopener noreferrer" target="_blank">View Project <span aria-hidden="true">↗</span></a></article><article class="project-card"><div class="project-head"><div aria-hidden="true" class="project-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 17v-5l3-6h12l3 6v5H3zM3 12h18M5 17v3h3v-3M16 17v3h3v-3M6 14h2M16 14h2"/></svg></div><h3>Vehicle Recall Prediction</h3></div><p>Applies text analytics and machine learning to consumer vehicle complaints to identify reported components and safety-related patterns for recall risk analysis.</p><div class="project-tech">Python · NLP · Machine Learning</div><a aria-label="View Vehicle Recall Prediction (opens in a new tab)" class="project-link" href="https://github.com/amani-1110/vehicle-recall-prediction" rel="noopener noreferrer" target="_blank">View Project <span aria-hidden="true">↗</span></a></article></div>
+</section><section class="pixel-panel experience portfolio-section" id="experience">
+<h2 class="section-title">PROFESSIONAL EXPERIENCE</h2>
+<p style="margin:0;">
+        🛠 Under construction.
+      </p>
+</section></div></div><div class="sparkles">˖⊹˖⊹˖⊹˖</div><div class="ai-disclosure" style="font-size: 0.5rem;">Generated with ChatGPT</div></main><script>
+function showPage() {
+  const page = location.hash === '#portfolio' ? 'portfolio' : 'home';
+  for (const id of ['home','portfolio']) document.getElementById(id).hidden = id !== page;
+  document.querySelectorAll('.site-nav a').forEach(link => {
+    if (link.hash === '#' + page) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  document.title = 'Amani-Myriam Maamar | ' + (page === 'home' ? 'Home' : 'Portfolio');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+</script></body></html>
